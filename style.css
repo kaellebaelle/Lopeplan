@@ -1,0 +1,48 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    margin: 0;
+    background: #f2f2f7;
+    color: #000;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    background: white;
+    position: sticky;
+    top: 0;
+}
+
+header button {
+    font-size: 20px;
+    background: none;
+    border: none;
+}
+
+main {
+    padding: 16px;
+}
+
+.day {
+    background: white;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+.day h3 {
+    margin: 0 0 8px 0;
+}
+
+.inputs {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+    font-size: 16px;
+}

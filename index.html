@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Løpeplan</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head>
+<body>
+
+    <header>
+        <button id="prevWeek">←</button>
+        <div>
+            <h1 id="weekTitle"></h1>
+            <p id="weekTotal"></p>
+        </div>
+        <button id="nextWeek">→</button>
+    </header>
+
+    <main id="days"></main>
+
+    <script src="app.js"></script>
+</body>
+</html>
